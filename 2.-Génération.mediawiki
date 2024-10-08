@@ -1,6 +1,8 @@
-   Les Pokémons sont séparé en génération, les générations désigne les Pokémons spécifique a une région.
+Les Pokémons sont séparé en génération, les générations désigne les Pokémons spécifique a une région.
 Ces régions sont associés dans un premier temps aux jeux, mais aussi aux dessins animé et aux jeux de carte (TCG pour Trading Card Game).
 Le nom génération est souvent contracté en gen suivi d'un numéro désignant la région par rapport a son ordre de parution (gen 1 pour la région de Kanto, gen 7 pour la région d'Alola, etc...).
-   Chaque génération est composé de Pokémon avec un, deux voir trois stage d'évolution, les Pokémons de même lignée évolutives sont considéré comme de la même "famille" de Pokémons.
+
+Chaque génération est composé de Pokémon avec un, deux voir trois stage d'évolution, les Pokémons de même lignée évolutives sont considéré comme de la même "famille" de Pokémons.
 Parmi ces familles, trois sont considéré comme les Starters de leurs Région, ces familles partages plusieurs points commun ont toutes un lignées évolutives a trois stages, ils sont les premiers dans leur pokédex régional, toujours dans l'ordre type plante, type feu, type eau et ils sont les seuls pokémon que l'on peut choisir dans la plupart des jeux Pokémons "classique" (a leur stage de base).
-   Le nombres de pokémon par génération varie (72 en gen 6, 156 en gen 5), mais on peut  \n  considéré une moyenne de 100 pokémon par génération.
+
+Le nombres de pokémon par génération varie (72 en gen 6, 156 en gen 5), mais on peut considéré une moyenne de 100 pokémon par génération.
