@@ -6,13 +6,13 @@ C'est un jeu en tour par tour, ou chaque joueur joue avec son propre deck (compo
 -La préparation:
 Au début de celle-ci, chaque joueur pioche 7 cartes de son deck respectifs (chaque joueur ne joue qu'avec son deck, il n'y a pas d'interaction directe entre les decks (échange de cartes, mélange, etc...).
 Après ca, chaque joueur peut poser un ou plusieurs pokémon base (pokémon non évolué) en pokémon actif (un seul) et dans le banc (5 au maximum).
+-La partie:
+Après ça, la partie commence réellement, le joueur qui commence est choisi au pile au face, puis chaque tour, un joueur peut faire diverse action, comme piocher une carte, mettre une énergie sur un pokémon, attaqué, changer le pokémon actif, et bien d'autre selon la description des attaques et aptitudes sur la carte.
 
-Conditions de victoire
-Un joueur gagne la partie quand :
-
-il met K.O. le Pokémon défenseur de son adversaire et que ce dernier n'a plus de Pokémon sur le banc.
-il ramasse ses cartes récompenses (dépend des combats).
-son adversaire ne peut pas piocher une carte lors de sa phase de pioche, au début de son tour.
+Le vainqueur d'une partie est défini lorsque:
+-il met K.O. le Pokémon défenseur de son adversaire et que ce dernier n'a plus de Pokémon sur le banc.
+-il ramasse ses cartes récompenses (dépend des combats).
+-son adversaire ne peut pas piocher une carte lors de sa phase de pioche, au début de son tour.
 
 Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vidéo : au lieu de 18 types, 10 seulement existent dans ce jeu.
 
