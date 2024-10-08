@@ -6,3 +6,5 @@ La végétation de ce monde (sans compter les pokémons semblable a des plantes)
 type
 dresseur
 infrastructure
+
+<img src="https://static.wikia.nocookie.net/pokemon/images/8/8c/PokemonTypes.png/revision/latest?cb=20170417193722"/>
