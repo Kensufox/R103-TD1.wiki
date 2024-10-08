@@ -1,2 +1,5 @@
-1. https://github.com/Kensufox/R103-TD1/wiki/Concept
-2.
+0.Sommaire
+1.Concept
+2.Génération
+3.Dessins animé
+4.Trading Card Game
