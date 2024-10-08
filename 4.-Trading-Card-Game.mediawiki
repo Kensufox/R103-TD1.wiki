@@ -2,6 +2,8 @@ En plus des jeux vidéo, des dessins animés et autre adaptation, Pokémon poss�
 
 Le JCC Pokemon est initialement orienté pour être jouer a deux en un contre un, les règles en elle même ne sont pas très complexe comparé au autre JCC le précédant.
 
+
+
 Conditions de victoire
 Un joueur gagne la partie quand :
 
@@ -10,6 +12,8 @@ il ramasse ses cartes récompenses (dépend des combats).
 son adversaire ne peut pas piocher une carte lors de sa phase de pioche, au début de son tour.
 
 Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vidéo : au lieu de 18 types, 10 seulement existent dans ce jeu.
+
+<img src="https://www.pokepedia.fr/Plante_(JCC)">
 
 <img src="https://static.wikia.nocookie.net/pokemon/images/8/8c/PokemonTypes.png/revision/latest?cb=20170417193722"/>
 
