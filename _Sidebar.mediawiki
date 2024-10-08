@@ -1,14 +1,14 @@
-0. [[0. Sommaire|Sommaire]]
+  0. [[0. Sommaire|Sommaire]]
 
-1. [[1. Concept|Concept]]
+  1. [[1. Concept|Concept]]
 
-2. [[2.1 Première génération|Génération]]
+ ↓2. [[2. Génération|Génération]]
 
->2.1. Première Génération
+     2.1. Première Génération
 
-->2.1.1. Jeu
+     ->2.1.1. Jeu
 
-->2.1.2. Pokédex
+     ->2.1.2. Pokédex
 
 >2.2. Deuxième Génération
 
@@ -16,6 +16,6 @@
 
 ->2.2.2. Pokédex
 
-3. [[3. Dessins Animé|Dessins Animé]]
+  3. [[3. Dessins Animé|Dessins Animé]]
 
-4. [[4. Trading Card Game|Trading Card Game (TGC)]]
+  4. [[4. Trading Card Game|Trading Card Game (TGC)]]
