@@ -1,21 +1,21 @@
-0.Sommaire
+0. Sommaire
 
-1.Concept
+1. Concept
 
-2.Génération
+2. Génération
 
->Première Génération
+>2.1. Première Génération
 
-->Jeu
+->2.1.1. Jeu
 
-->Pokédex
+->2.1.2. Pokédex
 
->Deuxième Génération
+>2.2. Deuxième Génération
 
-->Jeu
+->2.2.1. Jeu
 
-->Pokédex
+->2.2.2. Pokédex
 
-3.Dessins animé
+3. Dessins animé
 
-4.Trading Card Game
+4. Trading Card Game
