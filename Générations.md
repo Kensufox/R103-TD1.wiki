@@ -1,1 +1,1 @@
-test2
+Les Pokémons sont séparés en génération, c'est à dire la version a laquelle ils ont été créé.
