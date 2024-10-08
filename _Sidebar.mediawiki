@@ -4,17 +4,17 @@
 
 ↓2. [[2. Génération|Génération]]
 
-↓↓2.1 [[2.1 Première génération|Première Génération]]
+↓↓ 2.1 [[2.1 Première génération|Première Génération]]
 
-↓↓2.1.1. [[2.1.1 Jeu| Le Jeu]]
+↓↓ 2.1.1. [[2.1.1 Jeu| Le Jeu]]
 
-↓↓2.1.2. [[2.1.2 Pokédex|Pokédex]]
+↓↓ 2.1.2. [[2.1.2 Pokédex|Pokédex]]
 
-↓2.2. Deuxième Génération
+↓ 2.2. Deuxième Génération
 
-↓↓2.2.1. Jeu
+↓↓ 2.2.1. Jeu
 
-↓↓2.2.2. Pokédex
+↓↓ 2.2.2. Pokédex
 
 3. [[3. Dessins Animé|Dessins Animé]]
 
