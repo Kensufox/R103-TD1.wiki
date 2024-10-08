@@ -4,4 +4,4 @@ Sommaire:
 --Pokédex
 --Jeux
 --Dessins animé
---Carte 
+--TCG
