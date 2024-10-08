@@ -1,8 +1,11 @@
 En plus des jeux vidéo, des dessins animés et autre adaptation, Pokémon possède également son propre jeu de cartes "Le Jeu de Cartes à Collectionner (JCC) Pokémon, souvent désigné sous son nom anglais Pokémon Trading Card Game (TCG)".
 
-Le JCC Pokemon est initialement orienté pour être jouer a deux en un contre un, les règles en elle même ne sont pas très complexe comparé au autre JCC le précédant.
+Le JCC Pokémon est initialement orienté pour être jouer a deux en un contre un, les règles en elle même ne sont pas très complexe comparé au autre JCC le précédant.
 
-
+C'est un jeu en tour par tour, ou chaque joueur joue avec son propre deck (composition de cartes), qui ce déroule en deux deux parti:
+-La préparation:
+Au début de celle-ci, chaque joueur pioche 7 cartes de son deck respectifs (chaque joueur ne joue qu'avec son deck, il n'y a pas d'interaction directe entre les decks (échange de cartes, mélange, etc...).
+Après ca, chaque joueur peut poser un ou plusieurs pokémon base (pokémon non évolué) en pokémon actif (un seul) et dans le banc (5 au maximum).
 
 Conditions de victoire
 Un joueur gagne la partie quand :
