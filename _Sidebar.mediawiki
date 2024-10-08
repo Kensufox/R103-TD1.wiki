@@ -1,8 +1,8 @@
-0. [[https://github.com/Kensufox/R103-TD1/wiki/1.-Concept|Sommaire]]
+0. [[0.Sommaire|Sommaire]]
 
-1. [[https://github.com/Kensufox/R103-TD1/wiki/1.-Concept|Concept]]
+1. Concept
 
-2. [[https://github.com/Kensufox/R103-TD1/wiki/2.-G%C3%A9n%C3%A9ration|Génération]]
+2. Génération
 
 >2.1. Première Génération
 
