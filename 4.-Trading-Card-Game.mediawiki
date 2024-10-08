@@ -17,4 +17,13 @@ Le vainqueur d'une partie est défini lorsque:
 Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vidéo : au lieu de 18 types, 10 seulement existent dans ce jeu.
 
 <img src="https://www.pokepedia.fr/images/c/cd/Miniature_Type_Plante_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/e/e5/Miniature_Type_Feu_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/9/98/Miniature_Type_Eau_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/5/5a/Miniature_Type_Obscurit%C3%A9_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/f/f9/Miniature_Type_M%C3%A9tal_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/4/41/Miniature_Type_%C3%89lectrique_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/0/09/Miniature_Type_Dragon_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/e/e2/Miniature_Type_Psy_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/1/13/Miniature_Type_Combat_JCC.png"/>
+<img src="https://www.pokepedia.fr/images/8/8a/Miniature_Type_Incolore_JCC.png"/>
 
