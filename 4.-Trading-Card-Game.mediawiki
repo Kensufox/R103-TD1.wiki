@@ -15,5 +15,4 @@ Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vid
 
 <img src="https://www.pokepedia.fr/Plante_(JCC)"/>
 
-<img src="https://static.wikia.nocookie.net/pokemon/images/8/8c/PokemonTypes.png/revision/latest?cb=20170417193722"/>
 
