@@ -56,13 +56,13 @@ n° 027/151 Sabelette <img src="https://img.pokemondb.net/sprites/home/normal/sa
 
 n° 028/151 Sablaireau <img src="https://img.pokemondb.net/sprites/home/normal/sandslash.png" />
 
-n° 029/151 Nidoran <img src="https://img.pokemondb.net/sprites/home/normal/nidoran♀.png" />
+n° 029/151 Nidoran <img src="https://img.pokemondb.net/sprites/home/normal/nidoran-f.png" />
 
 n° 030/151 Nidorina <img src="https://img.pokemondb.net/sprites/home/normal/nidorina.png" />
 
 n° 031/151 Nidoqueen <img src="https://img.pokemondb.net/sprites/home/normal/nidoqueen.png" />
 
-n° 032/151 Nidoran <img src="https://img.pokemondb.net/sprites/home/normal/nidoran♂.png" />
+n° 032/151 Nidoran <img src="https://img.pokemondb.net/sprites/home/normal/nidoran-m.png" />
 
 n° 033/151 Nidorino <img src="https://img.pokemondb.net/sprites/home/normal/nidorino.png" />
 
@@ -164,7 +164,7 @@ n° 081/151 Magneti <img src="https://img.pokemondb.net/sprites/home/normal/magn
 
 n° 082/151 Magneton <img src="https://img.pokemondb.net/sprites/home/normal/magneton.png" />
 
-n° 083/151 Canarticho <img src="https://img.pokemondb.net/sprites/home/normal/farfetch'd.png" />
+n° 083/151 Canarticho <img src="https://img.pokemondb.net/sprites/home/normal/farfetchd.png" />
 
 n° 084/151 Doduo <img src="https://img.pokemondb.net/sprites/home/normal/doduo.png" />
 
@@ -242,7 +242,7 @@ n° 120/151 Stari <img src="https://img.pokemondb.net/sprites/home/normal/staryu
 
 n° 121/151 Staross <img src="https://img.pokemondb.net/sprites/home/normal/starmie.png" />
 
-n° 122/151 M.Mime <img src="https://img.pokemondb.net/sprites/home/normal/mr. mime.png" />
+n° 122/151 M.Mime <img src="https://img.pokemondb.net/sprites/home/normal/mr-mime.png" />
 
 n° 123/151 Insecateur <img src="https://img.pokemondb.net/sprites/home/normal/scyther.png" />
 
