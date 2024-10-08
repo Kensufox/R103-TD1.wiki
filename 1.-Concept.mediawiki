@@ -1,10 +1,8 @@
 Les Pokémons, variant du nom d'origine Pocket Monster (PO.c.KE.t.MON.ster) est un concept créé par le japonais Satoshi Tajiri en 1995.
 L'univers de pokémons est peuple d'humains ainsi qu'une très grandes variété de créatures, les pokémons, qui sont fortement inspiré de divers élément de notre monde, cela peut aller d'une souris au capacité électrique, au dieu ce cet univers, en passant par des créatures fictives comme un renard a 9 queues.
 
-La végétation de ce monde (sans compter les pokémons semblable a des plantes)
+La végétation de ce monde (sans compter les pokémons semblable a des plantes) est très simpliste (surement pour ne pas voler la vedette aux pokémon), on voit généralement de l'herbe, des fleurs simples, des arbres. Les seuls plantes qui diffèrent de notre monde son les baies, ce sont des fruits poussant sur diverse plantes représentant donc la majorité de la flore de ce monde, même si principalement des arbres et des buissons, ces baies ont de nombreuses utilité, elles servent de nourritures, d'ingrédient pour concocté des potions (agissent principalement comme des soins pour les pokémons) ou des pokébloc, qui sont comme des friandises pour les pokémons, mais elles sont aussi l'un des composant des pokéballs.
 
-baie
 type
-pokeball
 dresseur
 infrastructure
