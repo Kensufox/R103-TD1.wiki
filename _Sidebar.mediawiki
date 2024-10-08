@@ -16,6 +16,6 @@
 
 ->2.2.2. Pokédex
 
-3. Dessins animé
+3. [[3. Dessins Animé|Dessins Animé]]
 
-4. Trading Card Game
+4. [[4. Trading Card Game|Trading Card Game (TGC)]]
