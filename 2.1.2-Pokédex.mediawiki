@@ -1,6 +1,8 @@
 Voici la liste des 151 Pokémons de la région de Kanto:
 
-001/151 Bulbizarre 
+n°001/151 Bulbasaur
+<img src="https://img.pokemondb.net/sprites/home/normal/bulbasaur.png" />
+
 
 002/151 Herbizarre
 
