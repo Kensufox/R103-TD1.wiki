@@ -1,153 +1,153 @@
-151 pokémon
+Voici la liste des 151 Pokémons de la première Région, Kanto
 
-Bulbizarre
-Herbizarre
-Florizarre
-Salameche
-Reptincel
-Dracaufeu
-Carapuce
-Carabaffe
-Tortank
-Chenipan
-Chrysacier
-Papilusion
-Aspicot
-Coconfort
-Dardargnan
-Roucool
-Roucoups
-Roucarnage
-Rattata
-Rattatac
-Piafabec
-Rapasdepic
-Abo
-Arbok
-Pikachu
-Raichu
-Sabelette
-Sablaireau
-Nidoran
-Nidorina
-Nidoqueen
-Nidoran
-Nidorino
-Nidoking
-Melofee
-Melodelfe
-Goupix
-Feunard
-Rondoudou
-Grodoudou
-Nosferapti
-Nosferalto
-Mystherbe
-Ortide
-Rafflesia
-Paras
-Parasect
-Mimitoss
-Aeromite
-Taupiqueur
-Triopikeur
-Miaouss
-Persian
-Psykokwak
-Akwakwak
-Ferosinge
-Colossinge
-Caninos
-Arcanin
-Ptitard
-Tetarte
-Tartard
-Abra
-Kadabra
-Alakazam
-Machoc
-Machopeur
-Mackogneur
-Chetiflor
-Boustiflor
-Empiflor
-Tentacool
-Tentacruel
-Racaillou
-Gravalanch
-Grolem
-Ponyta
-Galopa
-Ramoloss
-Flagadoss
-Magneti
-Magneton
-Canarticho
-Doduo
-Dodrio
-Otaria
-Lamantine
-Tadmorv
-Grotadmorv
-Kokiyas
-Crustabri
-Fantominus
-Spectrum
-Ectoplasma
-Onix
-Soporifik
-Hypnomade
-Krabby
-Krabboss
-Voltorbe
-Electrode
-Noeunoeuf
-Noadkoko
-Osselait
-Ossatueur
-Kicklee
-Tygnon
-Excelangue
-Smogo
-Smogogo
-Rhinocorne
-Rhinoferos
-Leveinard
-Saquedeneu
-Kangourex
-Hypotrempe
-Hypocean
-Poissirene
-Poissoroy
-Stari
-Staross
-M.Mime
-Insecateur
-Lippoutou
-Elektek
-Magmar
-Scarabrute
-Tauros
-Magicarpe
-Leviator
-Lokhlass
-Metamorph
-Evoli
-Aquali
-Voltali
-Pyroli
-Porygon
-Amonita
-Amonistar
-Kabuto
-Kabutops
-Ptera
-Ronflex
-Artikodin
-Electhor
-Sulfura
-Minidraco
-Draco
-Dracolosse
-Mewtwo
-Mew
+001/151 Bulbizarre
+002/151 Herbizarre
+003/151 Florizarre
+004/151 Salameche
+005/151 Reptincel
+006/151 Dracaufeu
+007/151 Carapuce
+008/151 Carabaffe
+009/151 Tortank
+010/151 Chenipan
+011/151 Chrysacier
+012/151 Papilusion
+013/151 Aspicot
+014/151 Coconfort
+015/151 Dardargnan
+016/151 Roucool
+017/151 Roucoups
+018/151 Roucarnage
+019/151 Rattata
+020/151 Rattatac
+021/151 Piafabec
+022/151 Rapasdepic
+023/151 Abo
+024/151 Arbok
+025/151 Pikachu
+026/151 Raichu
+027/151 Sabelette
+028/151 Sablaireau
+029/151 Nidoran
+030/151 Nidorina
+031/151 Nidoqueen
+032/151 Nidoran
+033/151 Nidorino
+034/151 Nidoking
+035/151 Melofee
+036/151 Melodelfe
+037/151 Goupix
+038/151 Feunard
+039/151 Rondoudou
+040/151 Grodoudou
+041/151 Nosferapti
+042/151 Nosferalto
+043/151 Mystherbe
+044/151 Ortide
+045/151 Rafflesia
+046/151 Paras
+047/151 Parasect
+048/151 Mimitoss
+049/151 Aeromite
+050/151 Taupiqueur
+051/151 Triopikeur
+052/151 Miaouss
+053/151 Persian
+054/151 Psykokwak
+055/151 Akwakwak
+056/151 Ferosinge
+057/151 Colossinge
+058/151 Caninos
+059/151 Arcanin
+060/151 Ptitard
+061/151 Tetarte
+062/151 Tartard
+063/151 Abra
+064/151 Kadabra
+065/151 Alakazam
+066/151 Machoc
+067/151 Machopeur
+068/151 Mackogneur
+069/151 Chetiflor
+070/151 Boustiflor
+071/151 Empiflor
+072/151 Tentacool
+073/151 Tentacruel
+074/151 Racaillou
+075/151 Gravalanch
+076/151 Grolem
+077/151 Ponyta
+078/151 Galopa
+079/151 Ramoloss
+080/151 Flagadoss
+081/151 Magneti
+082/151 Magneton
+083/151 Canarticho
+084/151 Doduo
+085/151 Dodrio
+086/151 Otaria
+087/151 Lamantine
+088/151 Tadmorv
+089/151 Grotadmorv
+090/151 Kokiyas
+091/151 Crustabri
+092/151 Fantominus
+093/151 Spectrum
+094/151 Ectoplasma
+095/151 Onix
+096/151 Soporifik
+097/151 Hypnomade
+098/151 Krabby
+099/151 Krabboss
+100/151 Voltorbe
+101/151 Electrode
+102/151 Noeunoeuf
+103/151 Noadkoko
+104/151 Osselait
+105/151 Ossatueur
+106/151 Kicklee
+107/151 Tygnon
+108/151 Excelangue
+109/151 Smogo
+110/151 Smogogo
+111/151 Rhinocorne
+112/151 Rhinoferos
+113/151 Leveinard
+114/151 Saquedeneu
+115/151 Kangourex
+116/151 Hypotrempe
+117/151 Hypocean
+118/151 Poissirene
+119/151 Poissoroy
+120/151 Stari
+121/151 Staross
+122/151 M.Mime
+123/151 Insecateur
+124/151 Lippoutou
+125/151 Elektek
+126/151 Magmar
+127/151 Scarabrute
+128/151 Tauros
+129/151 Magicarpe
+130/151 Leviator
+131/151 Lokhlass
+132/151 Metamorph
+133/151 Evoli
+134/151 Aquali
+135/151 Voltali
+136/151 Pyroli
+137/151 Porygon
+138/151 Amonita
+139/151 Amonistar
+140/151 Kabuto
+141/151 Kabutops
+142/151 Ptera
+143/151 Ronflex
+144/151 Artikodin
+145/151 Electhor
+146/151 Sulfura
+147/151 Minidraco
+148/151 Draco
+149/151 Dracolosse
+150/151 Mewtwo
+151/151 Mew
