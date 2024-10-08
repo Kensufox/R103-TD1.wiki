@@ -1,305 +1,303 @@
 Voici la liste des 151 Pokémons de la région de Kanto:
 
-n°001/151 Bulbasaur
-<img align="right" src="https://img.pokemondb.net/sprites/home/normal/bulbasaur.png" />
+n° 001/151 Bulbizarre <img src="https://img.pokemondb.net/sprites/home/normal/bulbasaur.png" /> 
 
+n° 002/151 Herbizarre <img src="https://img.pokemondb.net/sprites/home/normal/ivysaur.png" />
 
-002/151 Herbizarre
+n° 003/151 Florizarre <img src="https://img.pokemondb.net/sprites/home/normal/venusaur.png" />
 
-003/151 Florizarre
+n° 004/151 Salameche <img src="https://img.pokemondb.net/sprites/home/normal/charmander.png" />
 
-004/151 Salameche
+n° 005/151 Reptincel <img src="https://img.pokemondb.net/sprites/home/normal/charmeleon.png" />
 
-005/151 Reptincel
+n° 006/151 Dracaufeu <img src="https://img.pokemondb.net/sprites/home/normal/charizard.png" />
 
-006/151 Dracaufeu
+n° 007/151 Carapuce <img src="https://img.pokemondb.net/sprites/home/normal/squirtle.png" />
 
-007/151 Carapuce
+n° 008/151 Carabaffe <img src="https://img.pokemondb.net/sprites/home/normal/wartortle.png" />
 
-008/151 Carabaffe
+n° 009/151 Tortank <img src="https://img.pokemondb.net/sprites/home/normal/blastoise.png" />
 
-009/151 Tortank
+n° 010/151 Chenipan <img src="https://img.pokemondb.net/sprites/home/normal/caterpie.png" />
 
-010/151 Chenipan
+n° 011/151 Chrysacier <img src="https://img.pokemondb.net/sprites/home/normal/metapod.png" />
 
-011/151 Chrysacier
+n° 012/151 Papilusion <img src="https://img.pokemondb.net/sprites/home/normal/butterfree.png" />
 
-012/151 Papilusion
+n° 013/151 Aspicot <img src="https://img.pokemondb.net/sprites/home/normal/weedle.png" />
 
-013/151 Aspicot
+n° 014/151 Coconfort <img src="https://img.pokemondb.net/sprites/home/normal/kakuna.png" />
 
-014/151 Coconfort
+n° 015/151 Dardargnan <img src="https://img.pokemondb.net/sprites/home/normal/beedrill.png" />
 
-015/151 Dardargnan
+n° 016/151 Roucool <img src="https://img.pokemondb.net/sprites/home/normal/pidgey.png" />
 
-016/151 Roucool
+n° 017/151 Roucoups <img src="https://img.pokemondb.net/sprites/home/normal/pidgeotto.png" />
 
-017/151 Roucoups
+n° 018/151 Roucarnage <img src="https://img.pokemondb.net/sprites/home/normal/pidgeot.png" />
 
-018/151 Roucarnage
+n° 019/151 Rattata <img src="https://img.pokemondb.net/sprites/home/normal/rattata.png" />
 
-019/151 Rattata
+n° 020/151 Rattatac <img src="https://img.pokemondb.net/sprites/home/normal/raticate.png" />
 
-020/151 Rattatac
+n° 021/151 Piafabec <img src="https://img.pokemondb.net/sprites/home/normal/spearow.png" />
 
-021/151 Piafabec
+n° 022/151 Rapasdepic <img src="https://img.pokemondb.net/sprites/home/normal/fearow.png" />
 
-022/151 Rapasdepic
+n° 023/151 Abo <img src="https://img.pokemondb.net/sprites/home/normal/ekans.png" />
 
-023/151 Abo
+n° 024/151 Arbok <img src="https://img.pokemondb.net/sprites/home/normal/arbok.png" />
 
-024/151 Arbok
+n° 025/151 Pikachu <img src="https://img.pokemondb.net/sprites/home/normal/pikachu.png" />
 
-025/151 Pikachu
+n° 026/151 Raichu <img src="https://img.pokemondb.net/sprites/home/normal/raichu.png" />
 
-026/151 Raichu
+n° 027/151 Sabelette <img src="https://img.pokemondb.net/sprites/home/normal/sandshrew.png" />
 
-027/151 Sabelette
+n° 028/151 Sablaireau <img src="https://img.pokemondb.net/sprites/home/normal/sandslash.png" />
 
-028/151 Sablaireau
+n° 029/151 Nidoran <img src="https://img.pokemondb.net/sprites/home/normal/nidoran♀.png" />
 
-029/151 Nidoran
+n° 030/151 Nidorina <img src="https://img.pokemondb.net/sprites/home/normal/nidorina.png" />
 
-030/151 Nidorina
+n° 031/151 Nidoqueen <img src="https://img.pokemondb.net/sprites/home/normal/nidoqueen.png" />
 
-031/151 Nidoqueen
+n° 032/151 Nidoran <img src="https://img.pokemondb.net/sprites/home/normal/nidoran♂.png" />
 
-032/151 Nidoran 
+n° 033/151 Nidorino <img src="https://img.pokemondb.net/sprites/home/normal/nidorino.png" />
 
-033/151 Nidorino
+n° 034/151 Nidoking <img src="https://img.pokemondb.net/sprites/home/normal/nidoking.png" />
 
-034/151 Nidoking
+n° 035/151 Melofee <img src="https://img.pokemondb.net/sprites/home/normal/clefairy.png" />
 
-035/151 Melofee
+n° 036/151 Melodelfe <img src="https://img.pokemondb.net/sprites/home/normal/clefable.png" />
 
-036/151 Melodelfe
+n° 037/151 Goupix <img src="https://img.pokemondb.net/sprites/home/normal/vulpix.png" />
 
-037/151 Goupix
+n° 038/151 Feunard <img src="https://img.pokemondb.net/sprites/home/normal/ninetales.png" />
 
-038/151 Feunard
+n° 039/151 Rondoudou <img src="https://img.pokemondb.net/sprites/home/normal/jigglypuff.png" />
 
-039/151 Rondoudou
+n° 040/151 Grodoudou <img src="https://img.pokemondb.net/sprites/home/normal/wigglytuff.png" />
 
-040/151 Grodoudou
+n° 041/151 Nosferapti <img src="https://img.pokemondb.net/sprites/home/normal/zubat.png" /> 
 
-041/151 Nosferapti
+n° 042/151 Nosferalto <img src="https://img.pokemondb.net/sprites/home/normal/golbat.png" />
 
-042/151 Nosferalto
+n° 043/151 Mystherbe <img src="https://img.pokemondb.net/sprites/home/normal/oddish.png" />
 
-043/151 Mystherbe
+n° 044/151 Ortide <img src="https://img.pokemondb.net/sprites/home/normal/gloom.png" />
 
-044/151 Ortide
+n° 045/151 Rafflesia <img src="https://img.pokemondb.net/sprites/home/normal/vileplume.png" />
 
-045/151 Rafflesia
+n° 046/151 Paras <img src="https://img.pokemondb.net/sprites/home/normal/paras.png" />
 
-046/151 Paras
+n° 047/151 Parasect <img src="https://img.pokemondb.net/sprites/home/normal/parasect.png" />
 
-047/151 Parasect
+n° 048/151 Mimitoss <img src="https://img.pokemondb.net/sprites/home/normal/venonat.png" />
 
-048/151 Mimitoss
+n° 049/151 Aeromite <img src="https://img.pokemondb.net/sprites/home/normal/venomoth.png" />
 
-049/151 Aeromite
+n° 050/151 Taupiqueur <img src="https://img.pokemondb.net/sprites/home/normal/diglett.png" />
 
-050/151 Taupiqueur
+n° 051/151 Triopikeur <img src="https://img.pokemondb.net/sprites/home/normal/dugtrio.png" />
 
-051/151 Triopikeur
+n° 052/151 Miaouss <img src="https://img.pokemondb.net/sprites/home/normal/meowth.png" />
 
-052/151 Miaouss
+n° 053/151 Persian <img src="https://img.pokemondb.net/sprites/home/normal/persian.png" />
 
-053/151 Persian
+n° 054/151 Psykokwak <img src="https://img.pokemondb.net/sprites/home/normal/psyduck.png" />
 
-054/151 Psykokwak
+n° 055/151 Akwakwak <img src="https://img.pokemondb.net/sprites/home/normal/golduck.png" />
 
-055/151 Akwakwak
+n° 056/151 Ferosinge <img src="https://img.pokemondb.net/sprites/home/normal/mankey.png" />
 
-056/151 Ferosinge
+n° 057/151 Colossinge <img src="https://img.pokemondb.net/sprites/home/normal/primeape.png" />
 
-057/151 Colossinge
+n° 058/151 Caninos <img src="https://img.pokemondb.net/sprites/home/normal/growlithe.png" />
 
-058/151 Caninos
+n° 059/151 Arcanin <img src="https://img.pokemondb.net/sprites/home/normal/arcanine.png" />
 
-059/151 Arcanin 
+n° 060/151 Ptitard <img src="https://img.pokemondb.net/sprites/home/normal/poliwag.png" />
 
-060/151 Ptitard
+n° 061/151 Tetarte <img src="https://img.pokemondb.net/sprites/home/normal/poliwhirl.png" />
 
-061/151 Tetarte
+n° 062/151 Tartard <img src="https://img.pokemondb.net/sprites/home/normal/poliwrath.png" />
 
-062/151 Tartard
+n° 063/151 Abra <img src="https://img.pokemondb.net/sprites/home/normal/abra.png" />
 
-063/151 Abra
+n° 064/151 Kadabra <img src="https://img.pokemondb.net/sprites/home/normal/kadabra.png" />
 
-064/151 Kadabra
+n° 065/151 Alakazam <img src="https://img.pokemondb.net/sprites/home/normal/alakazam.png" />
 
-065/151 Alakazam
+n° 066/151 Machoc <img src="https://img.pokemondb.net/sprites/home/normal/machop.png" />
 
-066/151 Machoc
+n° 067/151 Machopeur <img src="https://img.pokemondb.net/sprites/home/normal/machoke.png" />
 
-067/151 Machopeur
+n° 068/151 Mackogneur <img src="https://img.pokemondb.net/sprites/home/normal/machamp.png" />
 
-068/151 Mackogneur
+n° 069/151 Chetiflor <img src="https://img.pokemondb.net/sprites/home/normal/bellsprout.png" />
 
-069/151 Chetiflor
+n° 070/151 Boustiflor <img src="https://img.pokemondb.net/sprites/home/normal/weepinbell.png" />
 
-070/151 Boustiflor
+n° 071/151 Empiflor <img src="https://img.pokemondb.net/sprites/home/normal/victreebel.png" />
 
-071/151 Empiflor
+n° 072/151 Tentacool <img src="https://img.pokemondb.net/sprites/home/normal/tentacool.png" />
 
-072/151 Tentacool
+n° 073/151 Tentacruel <img src="https://img.pokemondb.net/sprites/home/normal/tentacruel.png" />
 
-073/151 Tentacruel
+n° 074/151 Racaillou <img src="https://img.pokemondb.net/sprites/home/normal/geodude.png" />
 
-074/151 Racaillou
+n° 075/151 Gravalanch <img src="https://img.pokemondb.net/sprites/home/normal/graveler.png" />
 
-075/151 Gravalanch
+n° 076/151 Grolem <img src="https://img.pokemondb.net/sprites/home/normal/golem.png" />
 
-076/151 Grolem
+n° 077/151 Ponyta <img src="https://img.pokemondb.net/sprites/home/normal/ponyta.png" />
 
-077/151 Ponyta
+n° 078/151 Galopa <img src="https://img.pokemondb.net/sprites/home/normal/rapidash.png" />
 
-078/151 Galopa
+n° 079/151 Ramoloss <img src="https://img.pokemondb.net/sprites/home/normal/slowpoke.png" />
 
-079/151 Ramoloss
+n° 080/151 Flagadoss <img src="https://img.pokemondb.net/sprites/home/normal/slowbro.png" />
 
-080/151 Flagadoss
+n° 081/151 Magneti <img src="https://img.pokemondb.net/sprites/home/normal/magnemite.png" />
 
-081/151 Magneti
+n° 082/151 Magneton <img src="https://img.pokemondb.net/sprites/home/normal/magneton.png" />
 
-082/151 Magneton
+n° 083/151 Canarticho <img src="https://img.pokemondb.net/sprites/home/normal/farfetch'd.png" />
 
-083/151 Canarticho
+n° 084/151 Doduo <img src="https://img.pokemondb.net/sprites/home/normal/doduo.png" />
 
-084/151 Doduo
+n° 085/151 Dodrio <img src="https://img.pokemondb.net/sprites/home/normal/dodrio.png" />
 
-085/151 Dodrio
+n° 086/151 Otaria <img src="https://img.pokemondb.net/sprites/home/normal/seel.png" />
 
-086/151 Otaria
+n° 087/151 Lamantine <img src="https://img.pokemondb.net/sprites/home/normal/dewgong.png" />
 
-087/151 Lamantine
+n° 088/151 Tadmorv <img src="https://img.pokemondb.net/sprites/home/normal/grimer.png" />
 
-088/151 Tadmorv
+n° 089/151 Grotadmorv <img src="https://img.pokemondb.net/sprites/home/normal/muk.png" />
 
-089/151 Grotadmorv
+n° 090/151 Kokiyas <img src="https://img.pokemondb.net/sprites/home/normal/shellder.png" />
 
-090/151 Kokiyas
+n° 091/151 Crustabri <img src="https://img.pokemondb.net/sprites/home/normal/cloyster.png" />
 
-091/151 Crustabri
+n° 092/151 Fantominus <img src="https://img.pokemondb.net/sprites/home/normal/gastly.png" />
 
-092/151 Fantominus
+n° 093/151 Spectrum <img src="https://img.pokemondb.net/sprites/home/normal/haunter.png" />
 
-093/151 Spectrum
+n° 094/151 Ectoplasma <img src="https://img.pokemondb.net/sprites/home/normal/gengar.png" />
 
-094/151 Ectoplasma
+n° 095/151 Onix <img src="https://img.pokemondb.net/sprites/home/normal/onix.png" />
 
-095/151 Onix
+n° 096/151 Soporifik <img src="https://img.pokemondb.net/sprites/home/normal/drowzee.png" />
 
-096/151 Soporifik
+n° 097/151 Hypnomade <img src="https://img.pokemondb.net/sprites/home/normal/hypno.png" />
 
-097/151 Hypnomade
+n° 098/151 Krabby <img src="https://img.pokemondb.net/sprites/home/normal/krabby.png" />
 
-098/151 Krabby
+n° 099/151 Krabboss <img src="https://img.pokemondb.net/sprites/home/normal/kingler.png" />
 
-099/151 Krabboss 
+n° 100/151 Voltorbe <img src="https://img.pokemondb.net/sprites/home/normal/voltorb.png" />
 
-100/151 Voltorbe
+n° 101/151 Electrode <img src="https://img.pokemondb.net/sprites/home/normal/electrode.png" />
 
-101/151 Electrode
+n° 102/151 Noeunoeuf <img src="https://img.pokemondb.net/sprites/home/normal/exeggcute.png" />
 
-102/151 Noeunoeuf
+n° 103/151 Noadkoko <img src="https://img.pokemondb.net/sprites/home/normal/exeggutor.png" />
 
-103/151 Noadkoko
+n° 104/151 Osselait <img src="https://img.pokemondb.net/sprites/home/normal/cubone.png" />
 
-104/151 Osselait
+n° 105/151 Ossatueur <img src="https://img.pokemondb.net/sprites/home/normal/marowak.png" />
 
-105/151 Ossatueur
+n° 106/151 Kicklee <img src="https://img.pokemondb.net/sprites/home/normal/hitmonlee.png" />
 
-106/151 Kicklee
+n° 107/151 Tygnon <img src="https://img.pokemondb.net/sprites/home/normal/hitmonchan.png" />
 
-107/151 Tygnon
+n° 108/151 Excelangue <img src="https://img.pokemondb.net/sprites/home/normal/lickitung.png" />
 
-108/151 Excelangue
+n° 109/151 Smogo <img src="https://img.pokemondb.net/sprites/home/normal/koffing.png" />
 
-109/151 Smogo
+n° 110/151 Smogogo <img src="https://img.pokemondb.net/sprites/home/normal/weezing.png" />
 
-110/151 Smogogo
+n° 111/151 Rhinocorne <img src="https://img.pokemondb.net/sprites/home/normal/rhyhorn.png" />
 
-111/151 Rhinocorne
+n° 112/151 Rhinoferos <img src="https://img.pokemondb.net/sprites/home/normal/rhydon.png" />
 
-112/151 Rhinoferos
+n° 113/151 Leveinard <img src="https://img.pokemondb.net/sprites/home/normal/chansey.png" />
 
-113/151 Leveinard
+n° 114/151 Saquedeneu <img src="https://img.pokemondb.net/sprites/home/normal/tangela.png" />
 
-114/151 Saquedeneu
+n° 115/151 Kangourex <img src="https://img.pokemondb.net/sprites/home/normal/kangaskhan.png" />
 
-115/151 Kangourex
+n° 116/151 Hypotrempe <img src="https://img.pokemondb.net/sprites/home/normal/horsea.png" />
 
-116/151 Hypotrempe
+n° 117/151 Hypocean <img src="https://img.pokemondb.net/sprites/home/normal/seadra.png" /> 
 
-117/151 Hypocean
+n° 118/151 Poissirene <img src="https://img.pokemondb.net/sprites/home/normal/goldeen.png" />
 
-118/151 Poissirene
+n° 119/151 Poissoroy <img src="https://img.pokemondb.net/sprites/home/normal/seaking.png" />
 
-119/151 Poissoroy
+n° 120/151 Stari <img src="https://img.pokemondb.net/sprites/home/normal/staryu.png" />
 
-120/151 Stari
+n° 121/151 Staross <img src="https://img.pokemondb.net/sprites/home/normal/starmie.png" />
 
-121/151 Staross
+n° 122/151 M.Mime <img src="https://img.pokemondb.net/sprites/home/normal/mr. mime.png" />
 
-122/151 M.Mime
+n° 123/151 Insecateur <img src="https://img.pokemondb.net/sprites/home/normal/scyther.png" />
 
-123/151 Insecateur
+n° 124/151 Lippoutou <img src="https://img.pokemondb.net/sprites/home/normal/jynx.png" />
 
-124/151 Lippoutou
+n° 125/151 Elektek <img src="https://img.pokemondb.net/sprites/home/normal/electabuzz.png" />
 
-125/151 Elektek
+n° 126/151 Magmar <img src="https://img.pokemondb.net/sprites/home/normal/magmar.png" />
 
-126/151 Magmar
+n° 127/151 Scarabrute <img src="https://img.pokemondb.net/sprites/home/normal/pinsir.png" />
 
-127/151 Scarabrute
+n° 128/151 Tauros <img src="https://img.pokemondb.net/sprites/home/normal/tauros.png" />
 
-128/151 Tauros
+n° 129/151 Magicarpe <img src="https://img.pokemondb.net/sprites/home/normal/magikarp.png" />
 
-129/151 Magicarpe
+n° 130/151 Leviator <img src="https://img.pokemondb.net/sprites/home/normal/gyarados.png" />
 
-130/151 Leviator
+n° 131/151 Lokhlass <img src="https://img.pokemondb.net/sprites/home/normal/lapras.png" />
 
-131/151 Lokhlass
+n° 132/151 Metamorph <img src="https://img.pokemondb.net/sprites/home/normal/ditto.png" />
 
-132/151 Metamorph
+n° 133/151 Evoli <img src="https://img.pokemondb.net/sprites/home/normal/eevee.png" />
 
-133/151 Evoli
+n° 134/151 Aquali <img src="https://img.pokemondb.net/sprites/home/normal/vaporeon.png" />
 
-134/151 Aquali
+n° 135/151 Voltali <img src="https://img.pokemondb.net/sprites/home/normal/jolteon.png" />
 
-135/151 Voltali
+n° 136/151 Pyroli <img src="https://img.pokemondb.net/sprites/home/normal/flareon.png" />
 
-136/151 Pyroli
+n° 137/151 Porygon <img src="https://img.pokemondb.net/sprites/home/normal/porygon.png" />
 
-137/151 Porygon
+n° 138/151 Amonita <img src="https://img.pokemondb.net/sprites/home/normal/omanyte.png" />
 
-138/151 Amonita
+n° 139/151 Amonistar <img src="https://img.pokemondb.net/sprites/home/normal/omastar.png" />
 
-139/151 Amonistar
+n° 140/151 Kabuto <img src="https://img.pokemondb.net/sprites/home/normal/kabuto.png" />
 
-140/151 Kabuto
+n° 141/151 Kabutops <img src="https://img.pokemondb.net/sprites/home/normal/kabutops.png" />
 
-141/151 Kabutops
+n° 142/151 Ptera <img src="https://img.pokemondb.net/sprites/home/normal/aerodactyl.png" />
 
-142/151 Ptera
+n° 143/151 Ronflex <img src="https://img.pokemondb.net/sprites/home/normal/snorlax.png" />
 
-143/151 Ronflex
+n° 144/151 Artikodin <img src="https://img.pokemondb.net/sprites/home/normal/articuno.png" />
 
-144/151 Artikodin
+n° 145/151 Electhor <img src="https://img.pokemondb.net/sprites/home/normal/zapdos.png" />
 
-145/151 Electhor
+n° 146/151 Sulfura <img src="https://img.pokemondb.net/sprites/home/normal/moltres.png" />
 
-146/151 Sulfura
+n° 147/151 Minidraco <img src="https://img.pokemondb.net/sprites/home/normal/dratini.png" />
 
-147/151 Minidraco
+n° 148/151 Draco <img src="https://img.pokemondb.net/sprites/home/normal/dragonair.png" />
 
-148/151 Draco
+n° 149/151 Dracolosse <img src="https://img.pokemondb.net/sprites/home/normal/dragonite.png" />
 
-149/151 Dracolosse
+n° 150/151 Mewtwo <img src="https://img.pokemondb.net/sprites/home/normal/mewtwo.png" />
 
-150/151 Mewtwo 
-
-151/151 Mew
+n° 151/151 Mew <img src="https://img.pokemondb.net/sprites/home/normal/mew.png" />
