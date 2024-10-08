@@ -13,6 +13,6 @@ son adversaire ne peut pas piocher une carte lors de sa phase de pioche, au déb
 
 Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vidéo : au lieu de 18 types, 10 seulement existent dans ce jeu.
 
-<img src="https://www.pokepedia.fr/Plante_(JCC)"/>
+<img src="https://www.pokepedia.fr/images/c/cd/Miniature_Type_Plante_JCC.png"/>
 
 
