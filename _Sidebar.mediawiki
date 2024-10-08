@@ -1,8 +1,8 @@
-0. [[0.Sommaire|Sommaire]]
+0. [[0. Sommaire|Sommaire]]
 
-1. Concept
+1. [[1. Concept|Concept]]
 
-2. Génération
+2. [[2.1 Première génération|Génération]]
 
 >2.1. Première Génération
 
