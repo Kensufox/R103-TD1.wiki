@@ -38,7 +38,7 @@ Les cartes principales, c'est a dire les pokémons, on une structure très spéc
 -en haut a droite, il y a le logo de son type et ses Point de Vie (PV).
 -en tout en bas, il y a la date d'impression de la carte, et le nom de la compagnie.
 -il y a le logo de l'édition (sauf pour la première qui n'en a pas) en bas a gauche de la carte (ou au milieu a droite pour les anciennes éditions).
--il y a le numéro de la cartes dans l'édition juste a côté de l'édition (ou en bas a droite pour les anciennes éditions).
+-il y a le numéro de la cartes dans l'édition juste a côté de l'édition (ou en bas a droite pour les anciennes éditions), par exemple 58/102 (cette carte est la 58éme d'une édition contenant 102 cartes)
 -tout au milieu, il y a quelque information sur le pokémon.
 -juste au dessus, une illustration du pokémon.
 -et enfin, au milieu en bas, il y a ses attaques et capacité.
