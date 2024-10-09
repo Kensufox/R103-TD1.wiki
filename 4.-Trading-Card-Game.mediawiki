@@ -32,3 +32,19 @@ Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vid
 <img src="https://www.pokepedia.fr/images/1/13/Miniature_Type_Combat_JCC.png"/>
 <img src="https://www.pokepedia.fr/images/8/8a/Miniature_Type_Incolore_JCC.png"/>
 
+Les cartes Pokémon JCC sont obtenable essentiellement dans des paquets de cartes nommé booster, ces boosters on évolué au fur et a mesure du temps, mais sont principalement resté les mêmes, ils contiennes 10 cartes pokémon, dresseur, stade ou object (qui sont les catégorie principale des cartes), ainsi qu'une carte énergie et une carte code pour l'application JCC pokémon Live (qui est la version numérique).
+Les cartes principales, c'est a dire les pokémons, on une structure très spécifique:
+-en haut a gauche, il y a le stage du pokémon (base, niveau 1, niveau 2), ainsi que son nom.
+-en haut a droite, il y a le logo de son type et ses Point de Vie (PV).
+-en tout en bas, il y a la date d'impression de la carte, et le nom de la compagnie.
+-il y a le logo de l'édition (sauf pour la première qui n'en a pas) en bas a gauche de la carte (ou au milieu a droite pour les anciennes éditions).
+-il y a le numéro de la cartes dans l'édition juste a côté de l'édition (ou en bas a droite pour les anciennes éditions).
+-tout au milieu, il y a quelque information sur le pokémon.
+-juste au dessus, une illustration du pokémon.
+-et enfin, au milieu en bas, il y a ses attaques et capacité.
+
+<img src="https://pokemoncapture.fr/wp-content/uploads/2023/08/Pikachu-1.jpg"/>
+<img src="https://pokemoncapture.fr/wp-content/uploads/2023/08/Pikachu-2.jpg"/>
+La spécificité des boosters,
+
+
