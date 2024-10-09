@@ -20,5 +20,3 @@ Les Pokémons sont classé dans des catégories appelé [[5.4 Type|type]] défin
 
 [[https://static.wikia.nocookie.net/pokemon/images/8/8c/PokemonTypes.png | height = 300px]]
 
-infrastructure
-
