@@ -1,23 +1,23 @@
-En plus des jeux vidéo, des dessins animés et autre adaptation, Pokémon possède également son propre jeu de cartes "Le Jeu de Cartes à Collectionner (JCC) Pokémon, souvent désigné sous son nom anglais Pokémon Trading Card Game (TCG)".
+En plus des jeux vidéo, des dessins animés et autres adaptations, Pokémon possède également son propre jeu de cartes, "Le Jeu de Cartes à Collectionner (JCC) Pokémon, souvent désigné sous son nom anglais Pokémon Trading Card Game (TCG)".
 
-Le JCC Pokémon est initialement orienté pour être jouer a deux en un contre un, les règles en elle même ne sont pas très complexe comparé au autre JCC le précédant.
+Le JCC Pokémon est initialement orienté pour être joué à deux en un contre un, les règles en elle même ne sont pas très complexes comparé au autre JCC le précédant.
 
-C'est un jeu en tour par tour, ou chaque joueur joue avec son propre deck (composition de cartes), qui ce déroule en deux deux parti:
+C'est un jeu en tour par tour, où chaque joueur joue avec son propre deck (composition de cartes), qui se déroule en deux parties :
 
 -La préparation:
-Au début de celle-ci, chaque joueur pioche 7 cartes de son deck respectifs (chaque joueur ne joue qu'avec son deck, il n'y a pas d'interaction directe entre les decks (échange de cartes, mélange, etc...).
-Après ca, chaque joueur peut poser un ou plusieurs pokémon base (pokémon non évolué) en pokémon actif (un seul) et dans le banc (5 au maximum).
+Au début de celle-ci, chaque joueur pioche 7 cartes de son deck respectif (chaque joueur ne joue qu'avec son deck, il n'y a pas d'interaction directe entre les decks, échange de cartes, mélange, etc...).
+Après ça, chaque joueur peut poser un ou plusieurs pokémons base (pokémon non évolué) en pokémon actif (un seul) et dans le banc (5 au maximum).
 
 -La partie:
-Après ça, la partie commence réellement, le joueur qui commence est choisi au pile au face, puis chaque tour, un joueur peut faire diverse action, comme piocher une carte, mettre une énergie sur un pokémon, attaqué, changer le pokémon actif, et bien d'autre selon la description des attaques et aptitudes sur la carte.
+Après ça, la partie commence réellement, le joueur qui commence est choisi au pile ou face, puis chaque tour, un joueur peut faire diverses actions, comme piocher une carte, mettre une énergie sur un pokémon, attaquer, changer le pokémon actif, et bien d'autres selon la description des attaques et aptitudes sur la carte.
 
 Le vainqueur d'une partie est défini lorsque:
 
--il met K.O. le Pokémon défenseur de son adversaire et que ce dernier n'a plus de Pokémon sur le banc.
+-Il met KO le Pokémon défenseur de son adversaire et que ce dernier n'a plus de Pokémon sur le banc.
 
--il ramasse ses cartes récompenses (dépend des combats).
+-Il ramasse ses cartes récompenses (dépend des combats).
 
--son adversaire ne peut pas piocher une carte lors de sa phase de pioche, au début de son tour.
+-Son adversaire ne peut pas piocher une carte lors de sa phase de pioche, au début de son tour.
 
 Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vidéo : au lieu de 18 types, 10 seulement existent dans ce jeu.
 
@@ -32,40 +32,41 @@ Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vid
 <img src="https://www.pokepedia.fr/images/1/13/Miniature_Type_Combat_JCC.png"/>
 <img src="https://www.pokepedia.fr/images/8/8a/Miniature_Type_Incolore_JCC.png"/>
 
-Les cartes Pokémon JCC sont obtenable essentiellement dans des paquets de cartes nommé booster, ces boosters on évolué au fur et a mesure du temps, mais sont principalement resté les mêmes, ils contiennes 10 cartes pokémon, dresseur, stade ou object (qui sont les catégorie principale des cartes), ainsi qu'une carte énergie et une carte code pour l'application JCC pokémon Live (qui est la version numérique).
-Les cartes principales, c'est a dire les pokémons, on une structure très spécifique:
+Les cartes Pokémon JCC sont obtenables essentiellement dans des paquets de cartes nommés boosters. Ces boosters ont évolué au fur et à mesure du temps, mais sont principalement restés les mêmes, ils contiennent 10 cartes pokémon, dresseur, stade ou objet (qui sont les catégories principales des cartes), ainsi qu'une carte énergie et une carte code pour l'application JCC Pokémon Live (qui est la version numérique).
+Les cartes principales, c'est-à-dire les pokémons, ont une structure très spécifique:
 
--en haut a gauche, il y a le stage du pokémon (base, niveau 1, niveau 2), ainsi que son nom.
+-en haut à gauche, il y a le stage du pokémon (base, niveau 1, niveau 2), ainsi que son nom.
 
--en haut a droite, il y a le logo de son type et ses Point de Vie (PV).
+-en haut à droite, il y a le logo de son type et ses Points de Vie (PV).
 
--en tout en bas, il y a la date d'impression de la carte, et le nom de la compagnie.
+-tout en bas, il y a la date d'impression de la carte, et le nom de la compagnie.
 
--il y a le logo de l'édition (sauf pour la première qui n'en a pas) en bas a gauche de la carte (ou au milieu a droite pour les anciennes éditions).
+-il y a le logo de l'édition (sauf pour la première qui n'en a pas) en bas à gauche de la carte (ou au milieu à droite pour les anciennes éditions).
 
--il y a le numéro de la cartes dans l'édition juste a côté de l'édition (ou en bas a droite pour les anciennes éditions), par exemple 58/102 (cette carte est la 58éme d'une édition contenant 102 cartes).
+-il y a le numéro de la carte dans l'édition juste à côté de l'édition (ou en bas à droite pour les anciennes éditions), par exemple 58/102 (cette carte est la 58e d'une édition contenant 102 cartes).
 
--juste a côté il y a le logo de la rareté de la carte, les rareté principale sont: commun, peu commun, rare, double rare, ultra rare,illustration rare, special illustration rare et hyper rare (la rareté promo désigne les cartes obtenable seulement a l'achat d'un pack spécifique)
+-Juste à côté, il y a le logo de la rareté de la carte. Les raretés principales sont: commun, peu commun, rare, double rare, ultra rare, illustration rare, special illustration rare et hyper rare (la rareté promo désigne les cartes obtenables seulement à l'achat d'un pack spécifique).
 
 
 [[ https://s3.amazonaws.com/ccg-corporate-production/news-images/CGCCards_Pokemon_regsymbols_lg20231228112255163.png | height = 150px ]]
 [[ https://s3.amazonaws.com/ccg-corporate-production/news-images/Pokemon_Symbols_Article_lg20231228111600319.png | height = 150px ]]
 
--tout au milieu, il y a quelque information sur le pokémon.
+– Tout au milieu, il y a quelques informations sur le pokémon.
 
--juste au dessus, une illustration du pokémon.
+– Juste au-dessus, une illustration du pokémon.
 
--et enfin, au milieu en bas, il y a ses attaques et capacité.
+– Et enfin, au milieu en bas, il y a ses attaques et ses capacités.
 
 [[ https://pokemoncapture.fr/wp-content/uploads/2023/08/Pikachu-1.jpg | height = 500px ]]
 [[ https://pokemoncapture.fr/wp-content/uploads/2023/08/Pikachu-2.jpg | height = 500px ]]
 
-La spécificité des boosters, c'est qu'il est garatie d'avoir plusieure cartes commune, deux cartes peu commune et les trois cartes restantes sont la plupart du temps des cartes rares, mais elles peuvents varié et être d'une rareté supérieur. La chance que cela arrive n'est pas si rare que ca (a peu prêt une chance sur deux), mais ce qui est réellement rare, c'est le niveau de rareté de cette carte "variante", donnant donc une forte valeur a ces cartes, d'autant plus que c'est carte on souvent des ilustration plus pousser, voir plus belle que les autres.
+La spécificité des boosters, c'est qu'il est garanti d'avoir plusieurs cartes communes, deux cartes peu communes et les trois cartes restantes sont la plupart du temps des cartes rares, mais elles peuvent varier et être d'une rareté supérieure. La chance que cela arrive n'est pas si rare que ça (à peu près une chance sur deux), mais ce qui est réellement rare, c'est le niveau de rareté de cette carte "variante", donnant donc une forte valeur à ces cartes, d'autant plus que ces cartes ont souvent des illustrations plus poussées, voire plus belles que les autres.
 
-(valeur moyenne d'une carte commune = 0.10€, valeur moyenne d'une carte spécial illustration rare = 100€)
+(valeur moyenne d'une carte commune = 0.10€, valeur moyenne d'une carte spéciale illustration rare = 100€)
 
 [[ https://www.cards-capital.com/76099/mimiqui.jpg | height = 500px ]]
 [[ https://www.cards-capital.com/71800/mimiqui-vmax.jpg | height = 500px ]]
 
-Tout cela pour dire que ces rareté de cartes on fait que la partie collection du JCC Pokémon est celle la plus "développer", d'autant plus grâce a la variété de produit fournis par pokémon compagnie.
+Tout cela pour dire que ces raretés de cartes ont fait que la partie collection du JCC Pokémon est celle la plus « développée », d'autant plus grâce à la variété de produits fournis par Pokémon Compagnie.
+
 
