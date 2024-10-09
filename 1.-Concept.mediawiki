@@ -16,7 +16,9 @@ Cet élément est l'un des point centrale de la plupart des jeux et dessins anim
 [[https://www.pokepedia.fr/images/thumb/3/32/Pok%C3%A9_Ball_anim%C3%A9.png/300px-Pok%C3%A9_Ball_anim%C3%A9.png | height = 250px]]
 [[https://41.media.tumblr.com/tumblr_mechreNEYS1rnvw1eo9_1280.jpg | height = 250px]]
 
-type
+Les pokémons sont classé dans des catégories appelé type définissant leurs capacité
+
+[[https://static.wikia.nocookie.net/pokemon/images/8/8c/PokemonTypes.png | height = 300px]]
+
 infrastructure
 
-<img src="https://static.wikia.nocookie.net/pokemon/images/8/8c/PokemonTypes.png/revision/latest?cb=20170417193722"/>
