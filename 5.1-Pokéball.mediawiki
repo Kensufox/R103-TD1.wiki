@@ -1,0 +1,39 @@
+Une pokéball est un objet utilisé pour capturer et transporter des Pokémon. Il s'agit d'une petite sphère composée de deux parties (pour les pokéballs classique, la partie supérieur est rouge et la partie inférieure est blanche)
+
+Lorsqu'un dresseur lance une Pokéball sur un Pokémon, la Pokéball tente de le capturer. Si le Pokémon est capturé avec succès, il est "miniaturisé" et stocké à l'intérieur de la balle. Le dresseur peut ainsi "invoquer" ce pokémon quand bon lui semble
+
+Pokéball : La version standard utilisée dans tous les jeux, avec un taux de capture normal.
+
+Super Ball (Great Ball) : Amélioration de la Pokéball standard, avec un taux de capture 1,5 fois supérieur.
+
+Hyper Ball (Ultra Ball) : Encore plus puissante, elle offre un taux de capture deux fois supérieur à celui de la Pokéball standard.
+
+Master Ball : Pokéball unique qui garantit la capture d'un Pokémon à chaque utilisation. Très rare.
+
+Safari Ball : Utilisée spécifiquement dans le Safari Zone pour capturer des Pokémon dans des conditions particulières.
+
+Filet Ball (Net Ball) : Très efficace contre les Pokémon de type Eau et Insecte.
+
+Luxe Ball (Luxury Ball) : Cette Pokéball augmente plus rapidement l'amitié du Pokémon capturé.
+
+Lune Ball (Moon Ball) : Efficace pour attraper les Pokémon qui évoluent avec une Pierre Lune, comme Nidorina.
+
+Sombre Ball (Dusk Ball) : Plus efficace la nuit ou dans des lieux sombres, comme des grottes.
+
+Chrono Ball (Timer Ball) : Plus elle est utilisée tard dans un combat, plus elle devient efficace.
+
+Honor Ball (Premier Ball) : Similaire à une Pokéball, mais elle est offerte pour chaque achat de 10 Pokéballs dans les boutiques.
+
+Rapide Ball (Quick Ball) : Très efficace si utilisée au tout début d’un combat.
+
+Lourd Ball (Heavy Ball) : Efficace pour capturer les Pokémon plus lourds, comme Snorlax.
+
+Amour Ball (Love Ball) : Idéale pour capturer des Pokémon du sexe opposé à celui de votre Pokémon.
+
+Balle de Rêve (Dream Ball) : Utilisée pour capturer les Pokémon endormis.
+
+
+Ces Pokéballs offrent différentes stratégies de capture en fonction du type de Pokémon ou des conditions spécifiques du combat.
+
+
+source : [[https://www.pockettactics.com/pokeball-types]]
