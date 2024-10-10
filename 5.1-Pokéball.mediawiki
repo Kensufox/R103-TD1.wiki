@@ -4,11 +4,19 @@ Lorsqu'un dresseur lance une Pokéball sur un Pokémon, la Pokéball tente de le
 
 Pokéball : La version standard utilisée dans tous les jeux, avec un taux de capture normal.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/0/00/Bag_Pok%C3%A9_Ball_SV_Sprite.png/80px-Bag_Pok%C3%A9_Ball_SV_Sprite.png]]
+
 Super Ball (Great Ball) : Amélioration de la Pokéball standard, avec un taux de capture 1,5 fois supérieur.
+
+[[https://archives.bulbagarden.net/media/upload/thumb/5/54/Bag_Great_Ball_SV_Sprite.png/80px-Bag_Great_Ball_SV_Sprite.png]]
 
 Hyper Ball (Ultra Ball) : Encore plus puissante, elle offre un taux de capture deux fois supérieur à celui de la Pokéball standard.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/5/55/Bag_Ultra_Ball_SV_Sprite.png/80px-Bag_Ultra_Ball_SV_Sprite.png]]
+
 Master Ball : Pokéball unique qui garantit la capture d'un Pokémon à chaque utilisation. Très rare.
+
+[[https://archives.bulbagarden.net/media/upload/thumb/a/a6/Bag_Master_Ball_SV_Sprite.png/80px-Bag_Master_Ball_SV_Sprite.png]]
 
 Safari Ball : Utilisée spécifiquement dans le Safari Zone pour capturer des Pokémon dans des conditions particulières.
 
