@@ -1,4 +1,4 @@
-Une pokéball est un objet utilisé pour capturer et transporter des Pokémon. Il s'agit d'une petite sphère composée de deux parties (pour les pokéballs classique, la partie supérieur est rouge et la partie inférieure est blanche)
+Une pokéball est un objet utilisé pour capturer et transporter des Pokémon. Il s'agit d'une petite sphère composée de deux parties (pour les pokéballs classiques, la partie supérieure est rouge et la partie inférieure est blanche).
 
 Lorsqu'un dresseur lance une Pokéball sur un Pokémon, la Pokéball tente de le capturer. Si le Pokémon est capturé avec succès, il est "miniaturisé" et stocké à l'intérieur de la balle. Le dresseur peut ainsi "invoquer" ce pokémon quand bon lui semble
 
