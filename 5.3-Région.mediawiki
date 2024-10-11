@@ -1,1 +1,28 @@
-une région est...
+Une région est une partie du monde Pokémon, mais aussi la carte explorable dans les jeux Pokémon. Avec une nouvelle région par génération, nous sommes donc à 9 (bientôt 10 avec l'arrivée de Pokémon Z.A).
+
+[[https://pokemonletsgo.pokemon.com/assets/img/kanto-region/reigon-map.jpg | height = 200px]]
+
+Ces régions ont leur propre population pokémon, et donc pokédex, elles se différencient par: leur coutume, leur style architectural, leur variante régionale (pokémon existant d'une autre région, mais sous une forme légèrement différente).
+
+[[https://www.pokepedia.fr/images/thumb/f/f6/Goupix-RFVF.png/800px-Goupix-RFVF.png | height = 150px]] Goupix sous sa forme originale de Kanto
+
+[[https://www.pokepedia.fr/images/thumb/e/e7/Goupix_d%27Alola-SL.png/800px-Goupix_d%27Alola-SL.png | height = 150px]] Goupix sous sa variante d'Alola
+
+Les nouvelles régions apportent aussi de temps en temps de nouvelles formes/évolutions pour les pokémons, comme :
+
+-Pokémon XY qui a rajouté les Mega-évolutions.
+
+[[https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/384.png | height = 150px]] <---> [[https://www.pokepedia.fr/images/thumb/1/14/M%C3%A9ga-Rayquaza-ROSA.png/640px-M%C3%A9ga-Rayquaza-ROSA.png | height = 150px]] exemple de Rayquaza et sa forme Méga-évolué.
+
+-Pokémon Soleil et Lune avec les capacités Z (qui permettent au pokémon de faire une attaque très puissante, une fois par combat)
+
+-Pokémon Épée et Bouclier avec les Gigamax et Dynamax
+
+[[https://www.pokepedia.fr/images/thumb/f/f3/Ouistempo-Dynamax.png/300px-Ouistempo-Dynamax.png]] Ce pokémon fait normalement 30 cm, mais fait presque la taille d'un stade sous sa forme Dynamax.
+
+[[https://www.pokepedia.fr/images/thumb/8/83/Papilusion-RFVF.png/110px-Papilusion-RFVF.png]] <---> 
+[[https://www.pokepedia.fr/images/thumb/1/18/Papilusion_%28Gigamax%29-EB.png/114px-Papilusion_%28Gigamax%29-EB.png]] Papilusion sous sa forme classique et Gigamax
+
+-Et enfin Pokémon Écarlate et Violet avec les Téracristallisation (oui, le nom de celui-là est assez long), qui permettent au Pokémon de changer de type le temps d'un combat.
+
+[[https://www.pokepedia.fr/images/thumb/a/ad/T%C3%A9racristallisation-EV.png/325px-T%C3%A9racristallisation-EV.png]]
