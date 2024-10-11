@@ -20,25 +20,47 @@ Master Ball : Pokéball unique qui garantit la capture d'un Pokémon à chaque u
 
 Safari Ball : Utilisée spécifiquement dans le Safari Zone pour capturer des Pokémon dans des conditions particulières.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/8/8d/Bag_Safari_Ball_SV_Sprite.png/80px-Bag_Safari_Ball_SV_Sprite.png]]
+
 Filet Ball (Net Ball) : Très efficace contre les Pokémon de type Eau et Insecte.
+
+[[https://archives.bulbagarden.net/media/upload/thumb/3/3b/Bag_Net_Ball_SV_Sprite.png/80px-Bag_Net_Ball_SV_Sprite.png]]
 
 Luxe Ball (Luxury Ball) : Cette Pokéball augmente plus rapidement l'amitié du Pokémon capturé.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/5/59/Bag_Luxury_Ball_SV_Sprite.png/80px-Bag_Luxury_Ball_SV_Sprite.png]]
+
 Lune Ball (Moon Ball) : Efficace pour attraper les Pokémon qui évoluent avec une Pierre Lune, comme Nidorina.
+
+[[https://archives.bulbagarden.net/media/upload/thumb/2/26/Bag_Moon_Ball_SV_Sprite.png/80px-Bag_Moon_Ball_SV_Sprite.png]]
 
 Sombre Ball (Dusk Ball) : Plus efficace la nuit ou dans des lieux sombres, comme des grottes.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/b/b1/Bag_Dusk_Ball_SV_Sprite.png/80px-Bag_Dusk_Ball_SV_Sprite.png]]
+
 Chrono Ball (Timer Ball) : Plus elle est utilisée tard dans un combat, plus elle devient efficace.
+
+[[https://archives.bulbagarden.net/media/upload/thumb/2/23/Bag_Timer_Ball_SV_Sprite.png/80px-Bag_Timer_Ball_SV_Sprite.png]]
 
 Honor Ball (Premier Ball) : Similaire à une Pokéball, mais elle est offerte pour chaque achat de 10 Pokéballs dans les boutiques.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/d/da/Bag_Premier_Ball_SV_Sprite.png/80px-Bag_Premier_Ball_SV_Sprite.png]]
+
 Rapide Ball (Quick Ball) : Très efficace si utilisée au tout début d’un combat.
+
+[[https://archives.bulbagarden.net/media/upload/thumb/7/72/Bag_Quick_Ball_SV_Sprite.png/80px-Bag_Quick_Ball_SV_Sprite.png]]
 
 Lourd Ball (Heavy Ball) : Efficace pour capturer les Pokémon plus lourds, comme Snorlax.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/4/46/Bag_Heavy_Ball_SV_Sprite.png/80px-Bag_Heavy_Ball_SV_Sprite.png]]
+
 Amour Ball (Love Ball) : Idéale pour capturer des Pokémon du sexe opposé à celui de votre Pokémon.
 
+[[https://archives.bulbagarden.net/media/upload/thumb/4/40/Bag_Love_Ball_SV_Sprite.png/80px-Bag_Love_Ball_SV_Sprite.png]]
+
 Balle de Rêve (Dream Ball) : Utilisée pour capturer les Pokémon endormis.
+
+[[https://archives.bulbagarden.net/media/upload/thumb/6/6a/Bag_Dream_Ball_SV_Sprite.png/80px-Bag_Dream_Ball_SV_Sprite.png]]
 
 
 Ces Pokéballs offrent différentes stratégies de capture en fonction du type de Pokémon ou des conditions spécifiques du combat.
