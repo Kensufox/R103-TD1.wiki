@@ -1,10 +1,32 @@
-Dans pokémon, il existe plusieurs infrastructure non-présent dans la vraie vie telle que:
+Dans Pokémon, de nombreuse infrastructures on été mis en place pour gérer les différents besoin créer par la présence des Pokémons:
 
-* Centre Pokémon: Il s'agit du lieu ou les pokémons peuvent se faire soigner
+- Les Centres Pokémons, que l'on peut considérer comme des centre vétérinaires pour Pokémons permettent de fournir des soins adapté au Pokémons. 
 
-* Arène Pokémon: Il s'agit du lieu ou les maitres d'arène affronte les dresseurs qui viennent pour tenter d'obtenir un badge
+[[https://www.pokebip.com/pages/general/images/centre-pokemon-lgpe-ext.png]]
 
-* Laboratoire: Il s'agit du lieu ou tout les professeurs travaille sur leurs projet respectif lié au pokémon
+Les blessures et maladie des Pokémons sont causé par des causes "naturel", mais aussi, par les combats Pokémon ou ils se battent en subissant les attaques ennemi pouvant être très violente.
+
+[[https://static1.millenium.org/articles/1/32/67/21/@/939090-mewto-strike-article_m-1.jpg | height = 150px]]
+
+- En parlant de combats Pokémon, les Arène Pokémon sont l'endroit ou les duels organisé ce déroule, ces duels sont soit contre des maîtres Pokémons, dresseur spécialisé dans un [[5.4 Type|type]] de Pokémon, et donc plus compliqué a battre que la plupart des autres dresseur, soit des tournois qui sont similaire a des tournoi de sport.
+
+[[https://www.media.pokekalos.fr/img/jeux/pev/arenes/arene1.png]]
+
+- Les Laboratoires Pokémon sont comme leur nom l'indique, des laboratoire de recherches sur les Pokémons, afin de mieux comprendre leurs comportements. Ces un lieu très important, car autres les connaissances fournis par ces bâtiments, ils sont l'endroit ou l'on récupère notre prémier Pokémon dans les [[2.1.1 Jeu|jeux]].
+
+[[https://www.pokepedia.fr/images/0/0d/Laboratoire_Pok%C3%A9mon_du_Professeur_Chen_Pok%C3%A9dex_National_RFVF.png | height = 200px]]
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
 
 * Dojo de la maitrise: Le Dojo de la Maîtrise est géré par Apia. Son mari, Mustar, gère l'entraînement des recrues. Ancien Maître de la Ligue de Galar pendant 18 ans, il a ensuite formé Tarak au dojo. Depuis sa retraite, il y entraîne de jeunes Dresseurs jugés méritants.
 
