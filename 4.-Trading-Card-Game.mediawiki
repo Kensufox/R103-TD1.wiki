@@ -1,11 +1,11 @@
 En plus des jeux vidéo, des dessins animés et autres adaptations, Pokémon possède également son propre jeu de cartes, "Le Jeu de Cartes à Collectionner (JCC) Pokémon, souvent désigné sous son nom anglais Pokémon Trading Card Game (TCG)".
 
-Le JCC Pokémon est initialement orienté pour être joué à deux en un contre un, les règles en elle même ne sont pas très complexes comparé au autre JCC le précédant.
+Le JCC Pokémon est initialement orienté pour être joué à deux en un contre un, les règles en elle-même ne sont pas très complexes comparé au autre JCC le précédant.
 
 C'est un jeu en tour par tour, où chaque joueur joue avec son propre deck (composition de cartes), qui se déroule en deux parties :
 
 -La préparation:
-Au début de celle-ci, chaque joueur pioche 7 cartes de son deck respectif (chaque joueur ne joue qu'avec son deck, il n'y a pas d'interaction directe entre les decks, échange de cartes, mélange, etc...).
+Au début de celle-ci, chaque joueur pioche 7 cartes de son deck respectif (chaque joueur ne joue qu'avec son deck, il n'y a pas d'interaction directe entre les decks, échange de cartes, mélange, etc…).
 Après ça, chaque joueur peut poser un ou plusieurs pokémons base (pokémon non évolué) en pokémon actif (un seul) et dans le banc (5 au maximum).
 
 -La partie:
@@ -62,11 +62,10 @@ Les cartes principales, c'est-à-dire les pokémons, ont une structure très sp�
 
 La spécificité des boosters, c'est qu'il est garanti d'avoir plusieurs cartes communes, deux cartes peu communes et les trois cartes restantes sont la plupart du temps des cartes rares, mais elles peuvent varier et être d'une rareté supérieure. La chance que cela arrive n'est pas si rare que ça (à peu près une chance sur deux), mais ce qui est réellement rare, c'est le niveau de rareté de cette carte "variante", donnant donc une forte valeur à ces cartes, d'autant plus que ces cartes ont souvent des illustrations plus poussées, voire plus belles que les autres.
 
-(valeur moyenne d'une carte commune = 0.10€, valeur moyenne d'une carte spéciale illustration rare = 100€)
+(valeur moyenne d'une carte commune = 0.10€, valeur moyenne d'une carte spéciale Illustration rare = 100€)
 
 [[ https://www.cards-capital.com/76099/mimiqui.jpg | height = 500px ]]
 [[ https://www.cards-capital.com/71800/mimiqui-vmax.jpg | height = 500px ]]
 
 Tout cela pour dire que ces raretés de cartes ont fait que la partie collection du JCC Pokémon est celle la plus « développée », d'autant plus grâce à la variété de produits fournis par Pokémon Compagnie.
-
 
