@@ -1,5 +1,5 @@
 Les Pokémons sont séparés en générations, les générations désignent les Pokémons spécifiques à une [[5.3 Région|‎région]].
-Ces [[5.3 Région|‎régions]] sont associées dans un premier temps aux jeux, mais aussi aux dessins animés et aux jeux de carte (TCG pour Trading Card Game).
+Ces [[5.3 Région|‎régions]] sont associées dans un premier temps aux [[2.1.1 Jeu|jeux]], mais aussi aux dessins animés et aux jeux de carte (TCG pour Trading Card Game).
 Le nom génération est souvent contracté en gen suivi d'un numéro désignant la région par rapport à son ordre de parution (gen 1 pour la région de Kanto, gen 7 pour la région d'Alola, etc…).
 
 Chaque génération est composée de Pokémon avec un, deux ou trois stages d'évolution. Les Pokémons de même lignée évolutive sont considérés comme de la même « famille » de Pokémons.
