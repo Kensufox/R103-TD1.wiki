@@ -1,2 +1,14 @@
-centre poké
-arene ect...
+Dans pokémon, il existe plusieurs infrastructure non-présent dans la vraie vie telle que:
+
+* Centre Pokémon: Il s'agit du lieu ou les pokémons peuvent se faire soigner
+
+* Arène Pokémon: Il s'agit du lieu ou les maitres d'arène affronte les dresseurs qui viennent pour tenter d'obtenir un badge
+
+* Laboratoire: Il s'agit du lieu ou tout les professeurs travaille sur leurs projet respectif lié au pokémon
+
+* Dojo de la maitrise: Le Dojo de la Maîtrise est géré par Apia. Son mari, Mustar, gère l'entraînement des recrues. Ancien Maître de la Ligue de Galar pendant 18 ans, il a ensuite formé Tarak au dojo. Depuis sa retraite, il y entraîne de jeunes Dresseurs jugés méritants.
+
+* Dojo de combat : Le Dojo de Combat est le lieu où se déroule le Tournoi K.O., une épreuve où les combats deviennent des séries de duel en 3 tours. Les règles sont les suivantes : Vous pouvez choisir entre le niveau 50 et le niveau Libre (les adversaires seront au niveau de votre Pokémon le plus puissant).
+
+
+ 
