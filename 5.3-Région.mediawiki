@@ -1,8 +1,8 @@
-Une région est une partie du monde Pokémon, mais aussi la carte explorable dans les jeux Pokémon. Avec une nouvelle région par génération, nous sommes donc à 9 (bientôt 10 avec l'arrivée de Pokémon Z.A).
+Une région est une partie du monde Pokémon, mais aussi la carte explorable dans les [[2.1.1 Jeu|jeux]] Pokémon. Avec une nouvelle région par génération, nous sommes donc à 9 (bientôt 10 avec l'arrivée de Pokémon Z.A).
 
 [[https://pokemonletsgo.pokemon.com/assets/img/kanto-region/reigon-map.jpg | height = 200px]]
 
-Ces régions ont leur propre population pokémon, et donc pokédex, elles se différencient par: leur coutume, leur style architectural, leur variante régionale (pokémon existant d'une autre région, mais sous une forme légèrement différente).
+Ces régions ont leur propre population pokémon, et donc [[2.1.2 Pokédex|pokédex]], elles se différencient par: leur coutume, leur style architectural, leur variante régionale (pokémon existant d'une autre région, mais sous une forme légèrement différente).
 
 [[https://www.pokepedia.fr/images/thumb/f/f6/Goupix-RFVF.png/800px-Goupix-RFVF.png | height = 150px]] Goupix sous sa forme originale de Kanto
 
