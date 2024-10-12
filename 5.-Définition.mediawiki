@@ -1,2 +1,12 @@
 Ici seras la catégorie dédiée au définition
 Toutes les définitions expliqué ici apparaitront en texte avec lien interne
+
+Définitions:
+
+5.1 [[5.1 Pokéball|Pokéball]]
+
+5.2 [[5.2 Région|Région]]
+
+5.3 [[5.3 Type|Types]]
+
+5.4 [[5.4 Infrastructure|Infrastructure]]
