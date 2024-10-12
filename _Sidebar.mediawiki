@@ -28,13 +28,11 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 5.1 [[5.1 Pokéball|Pokéball]]
 
-5.2 [[5.2 Dresseur|Dresseur]]
+5.2 [[5.2 Région|Région]]
 
-5.3 [[5.3 Région|Région]]
+5.3 [[5.3 Type|Types]]
 
-5.4 [[5.4 Type|Types]]
-
-5.5 [[5.5 Infrastructure|Infrastructure]]
+5.4 [[5.4 Infrastructure|Infrastructure]]
 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
