@@ -19,4 +19,3 @@ Cet élément est l'un des points centraux de la plupart des [[2.1.1 Jeu|jeux]] 
 Les Pokémons sont classés dans des catégories appelées [[5.3 Type|type]] Définissant leur capacité ainsi que leur attaque, ils sont au nombre de 18. Ces [[5.3 Type|types]] peuvent être comparés à la manière dont l'on classe les espèces vivantes sur terre, les plantes, les champignons, les animaux (qui contiennent les vertébrés et invertébrés, ainsi que leur dérivé). Le fait que les Pokémons ne soit pas tous des animaux justifie le manque de flore "non Pokémons", en permettant l'existence d'écosystèmes très développés. L'impact de l'industrie humaine sur les écosystèmes est même représenté à maintes reprises dans les différentes œuvres Pokémon.
 
 [[https://static.wikia.nocookie.net/pokemon/images/8/8c/PokemonTypes.png | height = 300px]]
-
