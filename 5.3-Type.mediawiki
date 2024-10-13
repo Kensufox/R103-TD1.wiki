@@ -15,9 +15,13 @@ Les attaques de type Électrique sont efficaces contre le type Eau, mais ineffic
 Types défensifs et offensifs :
 
 Lorsqu'un Pokémon lance une attaque, cette dernière est : 
--soit neutre (les dégâts reçus par le Pokémon adverse sont inchangés) ;
--soit super efficace (les dégâts reçus par le Pokémon adverse sont doublés) ; 
+
+-soit neutre (les dégâts reçus par le Pokémon adverse sont inchangés)
+
+-soit super efficace (les dégâts reçus par le Pokémon adverse sont doublés)
+
 -soit peu efficace (les dégâts reçus par le Pokémon adverse sont divisés par deux) 
+
 -ou soit inefficace (le Pokémon adverse ne reçoit aucun dégât)
 
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Pok%C3%A9mon_Table_des_types_1G.svg/660px-Pok%C3%A9mon_Table_des_types_1G.svg.png]]
