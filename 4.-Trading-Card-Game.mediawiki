@@ -19,7 +19,7 @@ Le vainqueur d'une partie est défini lorsque:
 
 -Son adversaire ne peut pas piocher une carte lors de sa phase de pioche, au début de son tour.
 
-Le JCC Pokémon utilise un système de types simplifié par rapport aux jeux vidéo : au lieu de 18 types, 10 seulement existent dans ce jeu.
+Le JCC Pokémon utilise un système de [[5.3 Type|types]] simplifié par rapport aux jeux vidéo : au lieu de 18 [[5.3 Type|types]], 10 seulement existent dans ce jeu.
 
 <img src="https://www.pokepedia.fr/images/c/cd/Miniature_Type_Plante_JCC.png"/>
 <img src="https://www.pokepedia.fr/images/e/e5/Miniature_Type_Feu_JCC.png"/>
@@ -37,7 +37,7 @@ Les cartes principales, c'est-à-dire les pokémons, ont une structure très sp�
 
 -en haut à gauche, il y a le stage du pokémon (base, niveau 1, niveau 2), ainsi que son nom.
 
--en haut à droite, il y a le logo de son type et ses Points de Vie (PV).
+-en haut à droite, il y a le logo de son [[5.3 Type|type]] et ses Points de Vie (PV).
 
 -tout en bas, il y a la date d'impression de la carte, et le nom de la compagnie.
 
