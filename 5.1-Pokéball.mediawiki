@@ -22,7 +22,7 @@ Safari Ball : Utilisée spécifiquement dans le Safari Zone pour capturer des Po
 
 [[https://archives.bulbagarden.net/media/upload/thumb/8/8d/Bag_Safari_Ball_SV_Sprite.png/80px-Bag_Safari_Ball_SV_Sprite.png]]
 
-Filet Ball (Net Ball) : Très efficace contre les Pokémon de type Eau et Insecte.
+Filet Ball (Net Ball) : Très efficace contre les Pokémon de [[5.3 Type|type]] Eau et Insecte.
 
 [[https://archives.bulbagarden.net/media/upload/thumb/3/3b/Bag_Net_Ball_SV_Sprite.png/80px-Bag_Net_Ball_SV_Sprite.png]]
 
@@ -63,7 +63,7 @@ Balle de Rêve (Dream Ball) : Utilisée pour capturer les Pokémon endormis.
 [[https://archives.bulbagarden.net/media/upload/thumb/6/6a/Bag_Dream_Ball_SV_Sprite.png/80px-Bag_Dream_Ball_SV_Sprite.png]]
 
 
-Ces Pokéballs offrent différentes stratégies de capture en fonction du type de Pokémon ou des conditions spécifiques du combat.
+Ces Pokéballs offrent différentes stratégies de capture en fonction du [[5.3 Type|type]] de Pokémon ou des conditions spécifiques du combat.
 
 
 source : [[https://www.pockettactics.com/pokeball-types]]
