@@ -29,4 +29,4 @@ Lorsqu'un Pokémon lance une attaque, cette dernière est : 
 Le système des types est un aspect stratégique extrêmement important dans les combats, car bien choisir ses attaques et ses Pokémon en fonction des types est un point très déterminant de l'issue d'un duel Pokémon.
 
 Les types servent donc de mécanique enrichissante pour les combats Pokémon, mais ils servent aussi à classer les Pokémons selon leurs spécificités. Par exemple, les types plantes et insectes réunissent (comme leur nom l'indique) des Pokémons semblables à des plantes et des insectes.
-Cela nous montre que les Pokémons sont bien le centre de cette univers (qui l'aurait cru), étant présent dans la faune et la flore de tous les écosystèmes, ils ont un impacte si important qu'ils sont même présent dans les [[5.5 Infrastructure|infrastructures]] humaines.
+Cela nous montre que les Pokémons sont bien le centre de cette univers (qui l'aurait cru), étant présent dans la faune et la flore de tous les écosystèmes, ils ont un impacte si important qu'ils sont même présent dans les [[5.4 Infrastructure|infrastructures]] humaines.
